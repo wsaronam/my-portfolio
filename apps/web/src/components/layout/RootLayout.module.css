@@ -1,6 +1,16 @@
+/* the whole page: header at the top, footer at the bottom, content in between,
+   even when a page is short */
 .shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+/* the page content: takes all leftover height and gets room above and below */
+.main {
     flex: 1;
-    padding-block: var(--space-5);
+    padding-block: var(--space-5) var(--space-6);
     transition: opacity 150ms ease;
 }
 

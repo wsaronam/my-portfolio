@@ -26,6 +26,18 @@ const projects: Project[] = [
         featured: true,
         repoUrl: 'https://github.com/wsaronam/web-vulnerability-scanner',
         liveUrl: 'https://web-vulnerability-scanner-kohl.vercel.app',
+    },
+
+    {
+        slug: 'my-portfolio',
+        title: 'My Portfolio',
+        summary: 'Full-stack TypeScript site with a blog I publish from my own admin panel. React frontend, Fastify API and PostgreSQL, with tests, CI and an A+ security headers grade.',
+        category: 'software',
+        tags: ['react', 'typescript', 'fastify', 'postgresql'],
+        date: '2026-11-28',
+        featured: true,
+        repoUrl: 'https://github.com/wsaronam/my-portfolio',
+        liveUrl: 'https://my-portfolio-five-henna-52.vercel.app/',
     }
 ]
 
