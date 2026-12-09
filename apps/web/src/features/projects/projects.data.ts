@@ -38,7 +38,19 @@ const projects: Project[] = [
         featured: true,
         repoUrl: 'https://github.com/wsaronam/my-portfolio',
         liveUrl: 'https://my-portfolio-five-henna-52.vercel.app/',
-    }
+    },
+
+    {
+        slug: 'phishing-detector',
+        title: 'Phishing URL Detector',
+        summary: 'Scores links for phishing risk and explains every finding, from brand look-alikes to brand names hidden in subdomains. React frontend, FastAPI backend, with private scan history, rate limiting and a CI security pipeline.',
+        category: 'security',
+        tags: ['react', 'fastapi', 'python', 'security'],
+        date: '2026-07-14',
+        featured: true,
+        repoUrl: 'https://github.com/wsaronam/phishing-detector',
+        liveUrl: 'https://phishing-detector-lyart.vercel.app/',
+    },
 ]
 
 
